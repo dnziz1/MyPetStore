@@ -1,4 +1,4 @@
-public class Cat extends Pet{
+public class Cat extends Pet implements IFeedable{
     private String color;
     private final String breed;
 
@@ -22,9 +22,18 @@ public class Cat extends Pet{
         return breed;
     }
 
-    @Override
+
     public void makeSound() {
         IO.println("Meow");
+    }
+
+    public void eat() {
+        IO.println("Sloppy eating.");
+    }
+
+    @Override
+    void doSomething() {
+
     }
 }
 

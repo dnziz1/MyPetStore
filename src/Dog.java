@@ -1,4 +1,4 @@
-public class Dog extends Pet{
+public class Dog extends Pet implements IFeedable, IAnimalActions{
     private String color;
     private final String breed;
 
@@ -7,8 +7,6 @@ public class Dog extends Pet{
         this.color = color;
         this.breed = breed;
     }
-
-
 
     public String getColor() {
         return color;
@@ -23,8 +21,21 @@ public class Dog extends Pet{
     }
 
     @Override
+    public void sleep() {
+        IO.println("ZZZZZ!");
+    }
+
+    @Override
     public void makeSound() {
-        super.makeSound();
         IO.println("and also goes Woof");
+    }
+
+    public void eat() {
+        IO.println("Nom nom!");
+    }
+
+    @Override
+    void doSomething() {
+        
     }
 }

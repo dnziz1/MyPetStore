@@ -1,4 +1,4 @@
-public class Pet {
+public abstract class Pet {
     private String name;
     private final String specie;
     int age;
@@ -37,9 +37,11 @@ public class Pet {
         return age;
     }
 
-    public void makeSound() {
+    abstract void doSomething();
+
+/*    public void makeSound() {
         IO.println("Humph!");
-    }
+    } */
 
     public void celebrateBirthday() {
         age++;

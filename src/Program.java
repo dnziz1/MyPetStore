@@ -25,6 +25,8 @@ public class Program {
         }
 
   */
+        Pet pet = new Pet("ImaPet", "Not really", 3);
+
         Dog bella = new Dog("Bella", 3, "brown", "Mongrel");
 
 
@@ -36,7 +38,7 @@ public class Program {
         bella.celebrateBirthday();
 
         // Upcasting
-        Pet fido = new Dog("Fido", 4, "Black and White", "Border Collie");
+        Dog fido = new Dog("Fido", 4, "Black and White", "Border Collie");
         fido.makeSound();
         fido.celebrateBirthday();
         // Downcasting
@@ -49,9 +51,15 @@ public class Program {
         petList.add(bella);
         petList.add(fido);
         petList.add(felix);
-
+/*
         for (Pet p : petList) {
             p.makeSound();
         }
+ */
+
+        felix.eat();
+//        fido.eat() // Fido was created as a Pet and not a Dog object
+        IAnimalActions.identify();
+        IAnimalActions.printAnimal(fido);
     }
 }
